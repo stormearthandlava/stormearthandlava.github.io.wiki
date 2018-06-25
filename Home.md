@@ -12,7 +12,7 @@ Location: `blog/_posts/` [Link](https://github.com/stormearthandlava/stormeartha
 
 File name scheme: `YYYY-MM-DD-your-custom-title-here.md`
 
-General content of the file:
+Minimal example:
 ```
 ---
 layout: post
@@ -37,7 +37,7 @@ Location: `guide/subcategory/` [Link](https://github.com/stormearthandlava/storm
 
 File name scheme: `descriptive_sane_short.md`
 
-General content of the file:
+Minimal example:
 ```
 ---
 layout: page
