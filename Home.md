@@ -55,12 +55,10 @@ File name scheme: `keep_it_sane.jpg` (`.jpg` is just an example)
 
 You can either include an image via Markdown or plain HTML. Markdown is easier but the image size can't be adjusted. If you need to change the size of an image, use the HTML verion.
 
-Markdown (size is not adjustable)
-
 `![alternative name]({{ "/assets/img/category/[subcategory/]name_of_file.jpg" | absolute_url }})`
 
-HTML
+Adjusting image size
 
-`<img src="{{ "/assets/img/category/[subcategory/]name_of_file.jpg" | absolute_url }}" height="X" width="Y" alt="alternative name"/>`
+`![alternative name]({{ "/assets/img/category/[subcategory/]name_of_file.jpg" | absolute_url }}){:height="X" width="Y"}`
 
 Replace `X` and `Y` with numbers. Your don't need to have both `height=` and `width=`. If only one is provided the proportions of the image are kept when resized.
