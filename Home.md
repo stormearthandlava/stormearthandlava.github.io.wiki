@@ -48,6 +48,19 @@ game_version: X.Y.Z
 Content here. Use Markdown or html tags to make it pretty.
 ```
 
+## Tooltips
+
+To add a fancy tooltip to a spell or item we prepared some shortcuts. Shortcuts are organized in three categories.
+
+- item
+- spell
+- talent
+
+ To create a "Lightning Bolt" text with tooltip and link to wowhead, you can write `{{ site.data.spell.lightning_bolt }}` into your Markdown text. You can always add the tooltip via its full name. Some abbreviations are pretty common and were added where appropriate. The Lightning Bolt example can be added as this too: `{{ site.data.spell.lb }}`. Either try out what works or read all already added shortcuts in `_data/`. All linked items are in `item.yml`, spells in `spell.yml`, and talents in `talent.yml`.
+
+If a necessary shortcut is missing, please add it, or create an issue, so others can add it for you.
+
+
 ## Images
 Save location: `assets/category/[subcategory/]` [Link](https://github.com/stormearthandlava/stormearthandlava.github.io/tree/master/assets)
 
