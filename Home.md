@@ -62,3 +62,28 @@ Adjusting image size
 `![alternative name]({{ "/assets/img/category/[subcategory/]name_of_file.jpg" | absolute_url }}){:height="X" width="Y"}`
 
 Replace `X` and `Y` with numbers. Your don't need to have both `height=` and `width=`. If only one is provided the proportions of the image are kept when resized.
+
+## Adding advanced information
+
+If you want to add advanced information either do that at the end of your post or hide it in an extendable area. Please have a look at [bootstrap collapse](https://getbootstrap.com/docs/4.1/components/collapse/) and use that. We adjusted the styling to match ours. **Attention:** If you want to keep including Markdown inside the html, you'll need to add `markdown="1"` to the innermost html tag.
+
+Example
+```html
+<div class="accordion" id="accordion">
+  <div class="card">
+    <div class="card-header" id="headingOne">
+      <h5 class="mb-0">
+        <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          Advanced Information
+        </button>
+      </h5>
+    </div>
+
+    <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#accordion">
+      <div class="card-body" markdown="1">
+        Your advanced information **with Markdown** should be here.
+      </div>
+    </div>
+  </div>
+</div>
+```
