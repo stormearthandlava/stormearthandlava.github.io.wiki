@@ -61,7 +61,7 @@ Adjusting image size
 
 `![alternative name]({{ "/assets/img/category/[subcategory/]name_of_file.jpg" | absolute_url }}){:height="X" width="Y"}`
 
-Replace `X` and `Y` with numbers. Your don't need to have both `height=` and `width=`. If only one is provided the proportions of the image are kept when resized.
+Replace `X` and `Y` with numbers. You don't need to have both `height=` and `width=`. If only one is provided the proportions of the image are kept when resized.
 
 ## Adding advanced information
 
