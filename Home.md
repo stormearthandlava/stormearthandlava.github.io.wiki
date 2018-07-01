@@ -100,3 +100,31 @@ Example
   </div>
 </div>
 ```
+
+## Charts
+
+If you want to add charts to a page or post, make sure to use the `highcharts_page` layout. Also you need to include a div with an id, which you'll then can use to add your chart into. Create the necessary javascript inside `/assets/js/`.
+
+example_page.md:
+```md
+---
+layout: highcharts_page
+title: Azerite Traits
+last_update: 2018-06-22 09:00:00
+game_version: 8.0.1
+---
+Hello World
+<div id="example_chart"></div>
+<script src="{{ "/assets/js/example_chart.js" | absolute_url }}"></script>
+```
+example_chart.js:
+```js
+Highhcarts.chart(
+  'example_chart', 
+  {
+    your highcharts data here
+  }
+);
+```
+
+Read up about charts and their options at [highcharts.com](https://www.highcharts.com/demo).
